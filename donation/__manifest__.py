@@ -4,7 +4,7 @@
 
 {
     "name": "Donation",
-    "version": "14.0.1.8.0",
+    "version": "15.0.1.0.0",
     "category": "Accounting",
     "license": "AGPL-3",
     "summary": "Manage donations",
